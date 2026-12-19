@@ -1,6 +1,6 @@
 # Radar Científico | Além da Terra
 
-Autora: Pamela Freitas Moreira
+Autora: Panfremo
 
 Fonte: https://www.nasa.gov/feed/
 
